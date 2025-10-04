@@ -1,0 +1,4 @@
+project_id = "pscdewfiwydzzuoffvfw"
+
+[functions.ai-buddy]
+verify_jwt = false
